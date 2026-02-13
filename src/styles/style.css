@@ -27,13 +27,16 @@ p {
     align-self: flex-end;
     position: absolute;
     left: 24.5%;
-    z-index: 3;
+    z-index: 4;
   }
   picture {
-    width: 500px;
     margin-inline-end: 0;
     box-shadow: 5px 5px 15px -3px #000000;
-    z-index: 2;
+    z-index: 3;
+    img {
+      width: 500px;
+      height: auto;
+    }
   }
   .text-wrapper {
     display: flex;
@@ -44,7 +47,9 @@ p {
     background-color: white;
     padding-block: 1rem;
     padding-inline: 2rem;
-    box-shadow: 3px 2px 5px -3px #d1c4c2;
+    box-shadow:
+      3px 2px 5px -3px #d1c4c2,
+      -1px 1px 5px #a4a0a4;
     z-index: 2;
 
     h2 {
@@ -115,7 +120,8 @@ p {
     .card {
       display: flex;
       flex-direction: column;
-      min-height: 450px;
+      padding-bottom: 4rem;
+      /* min-height: 450px; */
       box-shadow:
         -1px 0px 5px 0px #737b93,
         1px -7px 5px 0px #e5cbc7,
@@ -238,5 +244,86 @@ p {
   picture {
     width: 600px;
     height: auto;
+  }
+}
+
+@media (max-width: 48rem) {
+  .header {
+    padding: 2rem;
+    h1 {
+      font-size: 3rem;
+      left: 300px;
+      top: 25px;
+    }
+    picture {
+      transform: translateX(75px);
+      img {
+        width: 270px;
+        height: 310px;
+      }
+    }
+    .text-wrapper {
+      transform: translate(-30px, 75px);
+      gap: 1.25rem;
+      padding: 0.75rem 1.5rem;
+      align-items: flex-end;
+      h2 {
+        font-size: 2rem;
+      }
+      p {
+        margin-left: 3rem;
+        padding-left: 3.5rem;
+        max-width: 45ch;
+        line-height: 1.5;
+        font-size: 1rem;
+        text-wrap: balance;
+        text-align: start;
+      }
+    }
+  }
+  .content {
+    padding-inline: 3rem;
+    .custom-shape-divider-bottom-1770967278 {
+      top: -222px;
+    }
+
+    .custom-shape-divider-bottom-1770967278 svg {
+      height: 200px;
+    }
+    h2 {
+      transform: translateX(0);
+    }
+    .card-container {
+      grid-template-columns: repeat(2, minmax(300px, 400px));
+      .card {
+        padding-bottom: 2.5rem;
+
+        .card-pic {
+          padding: 3.5rem;
+        }
+      }
+    }
+  }
+
+  .footer {
+    padding: 1.5rem;
+
+    .contact {
+      gap: 1rem;
+
+      h2 {
+        font-size: 2.25rem;
+      }
+
+      p,
+      address {
+        font-size: 1rem;
+      }
+
+      .links-container {
+        gap: 1.5rem;
+        width: 1.5rem;
+      }
+    }
   }
 }
