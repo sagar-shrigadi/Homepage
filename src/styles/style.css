@@ -121,7 +121,6 @@ p {
       display: flex;
       flex-direction: column;
       padding-bottom: 4rem;
-      /* min-height: 450px; */
       box-shadow:
         -1px 0px 5px 0px #737b93,
         1px -7px 5px 0px #e5cbc7,
@@ -206,7 +205,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-around;
-  padding-block: 2rem;
+  padding: 2rem;
 
   .contact {
     display: flex;
@@ -237,7 +236,9 @@ p {
     .links-container {
       display: flex;
       gap: 2rem;
-      width: 2rem;
+      svg {
+        width: 2rem;
+      }
     }
   }
 
@@ -322,7 +323,95 @@ p {
 
       .links-container {
         gap: 1.5rem;
-        width: 1.5rem;
+        svg {
+          width: 1.5rem;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 28rem) {
+  .header {
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 1rem;
+    h1 {
+      font-size: 2.5rem;
+      left: 60px;
+      top: 300px;
+    }
+    picture {
+      transform: translateX(0px);
+      img {
+        width: 310px;
+        height: 350px;
+      }
+    }
+    .text-wrapper {
+      transform: translate(0px);
+      gap: 1.25rem;
+      padding: 0.5rem 1.15rem;
+      align-items: center;
+      h2 {
+        font-size: 1.75rem;
+      }
+      p {
+        margin-left: unset;
+        padding-left: unset;
+        max-width: 45ch;
+        line-height: 1.5;
+        font-size: 1rem;
+        text-wrap: balance;
+        text-align: start;
+      }
+    }
+  }
+  .content {
+    padding-inline: unset;
+    .custom-shape-divider-bottom-1770967278 {
+      top: -375px;
+    }
+
+    .custom-shape-divider-bottom-1770967278 svg {
+      height: 330px;
+    }
+    h2 {
+      align-self: center;
+    }
+    .card-container {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 400px));
+      .card {
+        padding-bottom: 2rem;
+
+        .card-pic {
+          padding: 3rem;
+        }
+
+        .card-text {
+          .card-header {
+            .links-container {
+              svg {
+                padding-top: 5px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .footer {
+    padding: 1rem;
+    flex-direction: column;
+
+    .contact {
+      gap: 1rem;
+      align-items: center;
+      padding-inline: 1rem;
+      margin-bottom: 1.5rem;
+
+      h2 {
+        font-size: 2rem;
       }
     }
   }
